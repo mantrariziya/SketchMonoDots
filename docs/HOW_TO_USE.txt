@@ -1,0 +1,4 @@
+MantOS Sketch MonoDots - How to Use
+
+1. Click Select An Image (PNG/JPG).
+2. Turtle canvas draws monochrome halftone dots.
